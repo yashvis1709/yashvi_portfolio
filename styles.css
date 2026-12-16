@@ -445,6 +445,8 @@ footer { padding: 30px 0 42px; color: var(--muted); font-size:13px; }
 .project-figure.photo { padding: 0; background: none; overflow: hidden; }
 .project-figure.photo img { border-radius: 14px; }
 .project-figure.photo figcaption { color: var(--muted); }
-.card-figure { margin: 16px 0 0; }
-.card-figure img { width: 100%; max-height: 260px; object-fit: contain; background: #fff; border-radius: 14px; display: block; }
-.card-figure figcaption { margin-top: 8px; font-size: 12px; color: var(--muted); }
+.project-subhead { margin: 18px 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.project-body h3 + .project-subhead { margin-top: 10px; }
+.project-body p { margin: 0; }
+.project-list { margin: 0; padding-left: 18px; }
+.project-list li { margin-bottom: 6px; line-height: 1.55; }
