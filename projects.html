@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Space engineering student projects in spacecraft systems, orbital mechanics, embedded systems, and design." />
+  <meta name="description" content="Aerospace engineering projects by Yashvi Shah: high-power rocketry, a 2nd-place CanSat, an RC payload aircraft, and an AI health assistant for astronauts." />
   <title>Projects | Yashvi Shah</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -32,44 +32,35 @@
 
     <section class="section">
       <div class="container project-grid">
-        <article class="project-card" id="hailstorm">
+        <article class="project-card" id="cosbeat">
           <div class="project-img-grid">
-            <img src="images/TMAD.jpg" alt="Yashvi holding RC Aircraft" />
-            <img src="images/TMADflight.jpg" alt="RC Aircraft flight test" />
+            <img src="images/cosbeat_app.jpg" alt="CosBEAT assistant answering a question about radiation, with sources cited" />
+            <img src="images/cosbeat_team.jpg" alt="Yashvi and her team at NASA Space Apps Toronto" />
           </div>
           <div class="project-body">
-            <div class="eyebrow">TMAD RC^3 Competition</div>
-            <div class="project-date">Jan 2026 - Aug 2026</div>
-            <h3>Remote Control Aircraft</h3>
-            <p>Collaborated with a multidisciplinary team to design and build a fully functional RC aircraft capable of safely transporting a payload. I was primarily responsible for manufacturing and assembly, putting the aircraft together from individual components, soldering and routing electrical wiring, and connecting the onboard electrical systems. I also helped test the aircraft and troubleshoot issues throughout the build. This experience strengthened my hands-on engineering skills, attention to detail, and ability to work with both mechanical and electrical systems while bringing a complex design from concept to flight.</p>
-            <div class="project-tags"><span class="tag">Electrical Wiring</span><span class="tag">CAD</span><span class="tag">Flight Testing</span><span class="tag">Airframe Design</span></div>
-             <div class="project-links">
-          <a class="project-link"
-             href="https://docs.google.com/presentation/d/19dlYsciCEPtYsi7GzKPdOb9Dhd_R3W7Z/edit?usp=sharing&ouid=105224889068681958290&rtpof=true&sd=true"
-             target="_blank"
-             rel="noopener">
-            View the Critical Design Review → 
-          </a>
-
-          <a class="project-link"
-             href="https://drive.google.com/file/d/17Y-Z8Djo_56-06uK97xco_RTai6ZiFHf/view?usp=sharing"
-             target="_blank"
-             rel="noopener">
-            Watch Flight Video →
-          </a>
+            <div class="eyebrow">NASA Space Apps Hackathon</div>
+            <div class="project-date">October 2026</div>
+            <h3>CosBEAT: AI Health Monitoring for Space</h3>
+            <p>Built a voice AI health assistant for astronauts, with a focus on female astronauts, during the NASA Space Apps Challenge. I built the entire AI chatbot, linking a local LLM and Google Gemini to NASA datasets as its only source of information, and paired the models with a rules-based safety engine so every answer is grounded in 23 NASA and women’s-health research findings. Astronauts can log nutrition, sleep, exercise, and menstrual cycles by voice, with the assistant asking clarifying questions and updating live dashboards. I also wrote the front end in HTML and JavaScript and deployed the project website.</p>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">LLMs</span><span class="tag">Google Gemini</span><span class="tag">JavaScript</span><span class="tag">Web Deployment</span></div>
           </div>
         </article>
 
         <article class="project-card" id="stardust">
-          <div class="project-img-grid">
-            <img src="images/stardustpose.jpg" alt="Yashvi holding RC Aircraft" />
-            <img src="images/stardustmanufacturing.jpg" alt="RC Aircraft flight test" />
+          <div class="project-img-grid three-up">
+            <img src="images/stardustpose.jpg" alt="Yashvi holding the Stardust high-power rocket" />
+            <img src="images/stardust_painted.jpg" alt="Stardust rocket freshly painted in gold, pink and black" />
+            <img src="images/stardust_pad.jpg" alt="Stardust rocket on the launch rail" />
           </div>
           <div class="project-body">
             <div class="eyebrow">MARS - Lead</div>
             <div class="project-date">August 2026</div>
             <h3>Stardust: High Power Rocket</h3>
-            <p>Designed, built, and successfully launched a high-powered rocket earning my Level 1 High-Power Rocketry (L1 HPR) certification. The vehicle was powered by a Cesaroni 164H90-12A solid rocket motor and achieved an approximately 400 m apogee with a maximum velocity of 97.4 m/s. The project involved airframe design, propulsion and recovery integration, aerodynamic stability analysis, and flight-performance simulation. The successful flight validated the vehicle’s structural integrity, stability, and overall flight performance.</p>
+            <p>Designed, built, and successfully launched a high-powered rocket earning my Level 1 High-Power Rocketry (L1 HPR) certification. The vehicle was powered by a Cesaroni 164H90-12A solid rocket motor and achieved an approximately 400 m apogee with a maximum velocity of 97.4 m/s. I designed the full rocket in OpenRocket and modelled every component in Onshape with tolerances so each part fit at assembly. Hours before launch, my final inspection caught a fin joint missing epoxy; I fixed it in time and the flight went well. The project involved airframe design, propulsion and recovery integration, aerodynamic stability analysis, and flight-performance simulation.</p>
+            <figure class="project-figure">
+              <img src="images/stardust_openrocket.jpg" alt="OpenRocket model of Stardust: 85.2 cm long, 1.84 cal stability, 386 m simulated apogee" loading="lazy" />
+              <figcaption>OpenRocket model: 85.2 cm long, 1,339 g with motor, 1.84 calibers of stability, 386 m simulated apogee at Mach 0.29.</figcaption>
+            </figure>
             <div class="project-tags"><span class="tag">High Power Rocketry</span><span class="tag">Recovery Systems</span><span class="tag">Aerodynamics</span><span class="tag">Structural Design</span></div>
           <div class="project-links">
           <a class="project-link"
@@ -79,7 +70,72 @@
             Watch Launch Video →
           </a>
          </div>
+          </div>
         </article>
+
+        <article class="project-card" id="hailstorm">
+          <div class="project-img-grid">
+            <img src="images/TMAD.jpg" alt="Yashvi holding RC Aircraft" />
+            <img src="images/TMADflight.jpg" alt="RC Aircraft flight test" />
+          </div>
+          <div class="project-body">
+            <div class="eyebrow">TMAD RC^3 Competition</div>
+            <div class="project-date">Jan 2026 - Aug 2026</div>
+            <h3>Remote Control Aircraft</h3>
+            <p>Co-designed and led the manufacturing of a 1.5 m wingspan, 1.9 kg payload-delivery aircraft with a multidisciplinary team. I measured, epoxied, and fitted the balsa and plywood airframe, and wired and soldered the propulsion and control electronics: a 3S LiPo, 40 A ESC, servos, and receiver. Load testing showed the landing gear was too weak for real landings, so I replaced the toy car wheels with tougher PETG 3D-printed ones and added supports under the fuselage. Flight testing and iterating on what we observed taught me how much proper load calculations and testing matter before applying real loads.</p>
+            <div class="project-tags"><span class="tag">Electrical Wiring</span><span class="tag">CAD</span><span class="tag">Flight Testing</span><span class="tag">Airframe Design</span></div>
+             <div class="project-links">
+          <a class="project-link"
+             href="https://docs.google.com/presentation/d/19dlYsciCEPtYsi7GzKPdOb9Dhd_R3W7Z/edit?usp=sharing&ouid=105224889068681958290&rtpof=true&sd=true"
+             target="_blank"
+             rel="noopener">
+            View the Critical Design Review →
+          </a>
+
+          <a class="project-link"
+             href="https://drive.google.com/file/d/17Y-Z8Djo_56-06uK97xco_RTai6ZiFHf/view?usp=sharing"
+             target="_blank"
+             rel="noopener">
+            Watch Flight Video →
+          </a>
+          </div>
+          </div>
+        </article>
+
+        <article class="project-card" id="cansat">
+          <div class="project-img-grid cad">
+            <img src="images/cansat_section.jpg" alt="Section view of the CanSat CAD model in Onshape" />
+            <img src="images/cansat_exploded.jpg" alt="CanSat three-pillar shelf structure in Onshape" />
+          </div>
+          <div class="project-body">
+            <div class="eyebrow">TMU CanSat Competition - 2nd Place</div>
+            <div class="project-date">Feb 2026 - May 2026</div>
+            <h3>CanSat: Can-Sized Satellite</h3>
+            <p>As mechanical and electrical lead, I designed and modelled a 500 g CanSat in Onshape, made up of a three-pillar shelf structure, a servo release mechanism, and mounts that place the GPS, IMU, barometer, and radio for clean sensor data. I created the wiring diagrams and electrical layout for the Arduino flight computer, sensors, NRF24L01 telemetry radio, and 7.4 V power system, and calculated the power budget. I also sized a 1.19 m² cruciform ripstop-nylon parachute from a drag balance to meet a 3 ± 1 m/s descent-rate requirement. Our team placed 2nd, and the project taught me to design backward from requirements and treat every part as part of a system.</p>
+            <div class="project-tags"><span class="tag">Onshape</span><span class="tag">Arduino</span><span class="tag">Wiring Diagrams</span><span class="tag">Power Budget</span><span class="tag">Parachute Sizing</span></div>
+          </div>
+        </article>
+
+        <article class="project-card" id="model-rocket">
+          <div class="project-img-grid">
+            <img src="images/icarus_team.jpg" alt="Yashvi and her MARS team holding the Icarus model rocket" />
+            <img src="images/icarus_cad.jpg" alt="Icarus rocket CAD model in Onshape" />
+          </div>
+          <div class="project-body">
+            <div class="eyebrow">MARS Competition Team</div>
+            <div class="project-date">Sep 2025 - Dec 2025</div>
+            <h3>Icarus: Competition Model Rocket</h3>
+            <p>My first rocket. With my MARS competition team, I designed Icarus in Onshape, simulated its flight in OpenRocket, and flew it to an apogee of 200 m (656 ft) on a Cesaroni G80 motor. This project introduced me to the full design, simulate, build, and fly cycle that I later used to scratch-build my Level 1 high-power rocket.</p>
+            <figure class="project-figure photo">
+              <img src="images/icarus_painted.jpg" alt="Icarus model rocket painted white with gold feather bands" loading="lazy" />
+              <figcaption>The finished Icarus, painted and ready for launch.</figcaption>
+            </figure>
+            <figure class="project-figure">
+              <img src="images/icarus_thrust.jpg" alt="Thrust curve of the Cesaroni 93G80-14A motor" loading="lazy" />
+              <figcaption>Cesaroni 93G80-14A thrust curve: 108 N peak, 84.1 N average, 1.12 s burn.</figcaption>
+            </figure>
+            <div class="project-tags"><span class="tag">Onshape</span><span class="tag">OpenRocket</span><span class="tag">Flight Simulation</span><span class="tag">Model Rocketry</span></div>
+          </div>
         </article>
        </div>
     </section>
