@@ -560,3 +560,10 @@ html, body { overflow-x: clip; }
 .skill-group .project-tags { padding-top: 14px; margin-top: 0; }
 .skill-group .tag { font-size: 13px; }
 @media (max-width: 880px) { .skills-grid { grid-template-columns: 1fr; } }
+
+/* CTA card spacing */
+.cta-card .card-link { display: flex; flex-direction: column; height: 100%; }
+.cta-card .project-body { padding: 26px 24px 28px; }
+.cta-card .project-body h3 { margin: 0 0 10px; }
+.cta-card .project-body p { margin: 0 0 28px; color: var(--muted); }
+.cta-card .btn-primary { margin-top: auto; }
