@@ -450,3 +450,5 @@ footer { padding: 30px 0 42px; color: var(--muted); font-size:13px; }
 .project-body p { margin: 0; }
 .project-list { margin: 0; padding-left: 18px; }
 .project-list li { margin-bottom: 6px; line-height: 1.55; }
+.project-img-grid.single { background: #fff; }
+.project-img-grid.single img { width: 100%; object-fit: contain; }

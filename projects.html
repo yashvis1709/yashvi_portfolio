@@ -32,6 +32,42 @@
 
     <section class="section">
       <div class="container project-grid">
+        <article class="project-card" id="reaction-wheel">
+          <div class="project-img-grid single">
+            <img src="images/rw_demo.gif" alt="Animation of the reaction wheel simulator performing a 90 degree slew and recovering from a nudge, with live angle and wheel-speed plots" />
+          </div>
+          <div class="project-body">
+            <div class="eyebrow">Personal Project - Ongoing (v1 of 4)</div>
+            <div class="project-date">December 2026</div>
+            <h3>Reaction Wheel Attitude Control System</h3>
+            <h4 class="project-subhead">Overview</h4>
+            <p>Satellites can’t push against anything to turn, so most point themselves with reaction wheels: spin a flywheel one way and the spacecraft rotates the other way. v1 is a single-axis attitude control simulator in Python, where a PID controller drives a reaction wheel to point a free-spinning platform, verified against realistic sensor noise and model error.</p>
+            <h4 class="project-subhead">What I did</h4>
+            <ul class="project-list">
+              <li>Derived the equations of motion and built an RK4 simulator, verifying the physics by showing total angular momentum is conserved to within 0.01% over 60 s</li>
+              <li>Designed a 200 Hz PID controller with torque and wheel-speed limits, anti-windup, and SAFE / DAMP / HOLD / SLEW modes, written with no physics inside so it can be ported to firmware</li>
+              <li>Modelled IMU noise, yaw drift, gyro bias, 10 ms sensor delay, 14-bit encoder resolution, and swivel friction</li>
+              <li>Ran a 100-run Monte Carlo study with ±20% inertia error and random gyro bias</li>
+              <li>Built an interactive Streamlit demo and wrote requirements with automated verification tests in pytest</li>
+            </ul>
+            <h4 class="project-subhead">Results</h4>
+            <ul class="project-list">
+              <li>Recovers within ±2° after a nudge in 0.85 s (requirement: under 5 s)</li>
+              <li>90° slew in 3.5 s with 4.9% overshoot and a 140 rpm peak wheel speed (requirements: under 5 s, under 10%, under 1200 rpm)</li>
+              <li>Passed all 100 Monte Carlo runs (worst case 3.66 s, 6.4% overshoot)</li>
+            </ul>
+            <h4 class="project-subhead">Problem I faced</h4>
+            <p>Adding an integral term to remove a small steady pointing error pushed overshoot to 27%. During slews the platform naturally lags the moving target, and the integrator was accumulating that lag. Integrating only while holding fixed it and cut the steady error from 0.35° to 0.08°.</p>
+            <h4 class="project-subhead">What’s next</h4>
+            <p>A steady disturbance slowly fills the wheel with momentum until it hits its speed limit (about 11 s for a 2 mN·m push). Real spacecraft dump momentum with magnetorquers, which is planned for v4. v2 will add a custom KiCad PCB (ESP32-S3, motor driver, IMU) with the controller in C, v3 adds flywheel FEA, LQR, and a Kalman filter, and v4 scales to 3-axis control in a 1U CubeSat form factor.</p>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">Controls</span><span class="tag">GNC</span><span class="tag">Simulation</span><span class="tag">NumPy</span><span class="tag">Streamlit</span><span class="tag">pytest</span></div>
+            <div class="project-links">
+              <a class="project-link" href="https://reaction-wheel-adcs.streamlit.app/" target="_blank" rel="noopener">Try the Live Demo →</a>
+              <a class="project-link" href="https://github.com/yashvis1709/reaction-wheel-adcs" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </div>
+        </article>
+
         <article class="project-card" id="cosbeat">
           <div class="project-img-grid">
             <img src="images/cosbeat_app.jpg" alt="CosBEAT assistant answering a question about radiation, with sources cited" />
