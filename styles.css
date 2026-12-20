@@ -543,3 +543,11 @@ html, body { overflow-x: clip; }
 .project-links { gap: 14px; }
 .detail-gallery { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 560px) { .detail-gallery { grid-template-columns: 1fr; } }
+
+/* ===== Simpler, fully clickable project cards ===== */
+.project-card { position: relative; }
+.card-stretch::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: 24px; }
+.card-cta { align-self: flex-start; margin-top: 22px; pointer-events: none; }
+.project-card:hover .card-cta { border-color: var(--accent-2); color: var(--accent-2); }
+.back-btn { margin-bottom: 26px; padding: 14px 22px; font-size: 16px; }
+@media (max-width: 560px) { .card-cta { align-self: stretch; } .back-btn { width: auto !important; } }
