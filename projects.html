@@ -3,8 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Aerospace engineering projects by Yashvi Shah: high-power rocketry, a 2nd-place CanSat, an RC payload aircraft, and an AI health assistant for astronauts." />
+  <meta name="description" content="Aerospace projects by Yashvi Shah: a reaction wheel attitude control simulator, an L1 high-power rocket, a 2nd-place CanSat, an RC payload aircraft, and an AI health assistant for astronauts." />
   <title>Projects | Yashvi Shah</title>
+  <link rel="canonical" href="https://yashvishah.com/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Yashvi Shah" />
+  <meta property="og:title" content="Projects | Yashvi Shah" />
+  <meta property="og:description" content="Aerospace projects by Yashvi Shah: a reaction wheel attitude control simulator, an L1 high-power rocket, a 2nd-place CanSat, an RC payload aircraft, and an AI health assistant for astronauts." />
+  <meta property="og:image" content="https://yashvishah.com/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Yashvi Shah, Aerospace Engineering Student, holding her Stardust rocket" />
+  <meta property="og:url" content="https://yashvishah.com/projects.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects | Yashvi Shah" />
+  <meta name="twitter:description" content="Aerospace projects by Yashvi Shah: a reaction wheel attitude control simulator, an L1 high-power rocket, a 2nd-place CanSat, an RC payload aircraft, and an AI health assistant for astronauts." />
+  <meta name="twitter:image" content="https://yashvishah.com/images/og-image.jpg" />
+  <meta name="theme-color" content="#050816" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -34,12 +52,17 @@
       <div class="container project-grid">
         <article class="project-card" id="reaction-wheel">
           <div class="project-img-grid single">
-            <img src="images/rw_demo.gif" alt="Animation of the reaction wheel simulator performing a 90 degree slew and recovering from a nudge, with live angle and wheel-speed plots" />
+            <video autoplay muted loop playsinline poster="images/rw_poster.jpg" aria-label="Animation of the reaction wheel simulator performing a 90 degree slew and recovering from a nudge, with live angle and wheel-speed plots">
+              <source src="images/rw_demo.webm" type="video/webm" />
+              <source src="images/rw_demo.mp4" type="video/mp4" />
+              <img src="images/rw_demo.gif" alt="Animation of the reaction wheel simulator performing a 90 degree slew and recovering from a nudge, with live angle and wheel-speed plots" />
+            </video>
           </div>
           <div class="project-body">
             <div class="eyebrow">Personal Project - Ongoing (v1 of 4)</div>
             <div class="project-date">December 2026</div>
             <h3>Reaction Wheel Attitude Control System</h3>
+            <p class="key-result">Passed 100/100 Monte Carlo runs, with a 90° slew in 3.5 s and 4.9% overshoot</p>
             <h4 class="project-subhead">Overview</h4>
             <p>Satellites can’t push against anything to turn, so most point themselves with reaction wheels: spin a flywheel one way and the spacecraft rotates the other way. v1 is a single-axis attitude control simulator in Python, where a PID controller drives a reaction wheel to point a free-spinning platform, verified against realistic sensor noise and model error.</p>
             <h4 class="project-subhead">What I did</h4>
@@ -77,6 +100,7 @@
             <div class="eyebrow">NASA Space Apps Hackathon</div>
             <div class="project-date">October 2026</div>
             <h3>CosBEAT: AI Health Monitoring for Space</h3>
+            <p class="key-result">Voice AI health assistant grounded in 23 NASA and women’s-health research findings</p>
             <h4 class="project-subhead">Overview</h4>
             <p>A voice AI health assistant for astronauts, with a focus on female astronauts. Crew members log nutrition, sleep, exercise, and menstrual cycles by voice, and the assistant asks clarifying questions and updates live health dashboards.</p>
             <h4 class="project-subhead">What I did</h4>
@@ -103,6 +127,7 @@
             <div class="eyebrow">MARS - Lead</div>
             <div class="project-date">August 2026</div>
             <h3>Stardust: High Power Rocket</h3>
+            <p class="key-result">Earned my L1 high-power rocketry certification: about 400 m apogee at 97.4 m/s</p>
             <h4 class="project-subhead">Overview</h4>
             <p>A high-power rocket I designed and built from scratch to earn my Level 1 High-Power Rocketry (L1 HPR) certification. Powered by a Cesaroni 164H90-12A solid motor, it reached an apogee of about 400 m and a maximum velocity of 97.4 m/s, and was recovered intact.</p>
             <h4 class="project-subhead">What I did</h4>
@@ -127,13 +152,14 @@
 
         <article class="project-card" id="hailstorm">
           <div class="project-img-grid">
-            <img src="images/TMAD.jpg" alt="Yashvi holding RC Aircraft" />
-            <img src="images/TMADflight.jpg" alt="RC Aircraft flight test" />
+            <img src="images/TMAD.jpg" alt="Yashvi holding the team’s blue RC aircraft in a field" />
+            <img src="images/TMADflight.jpg" alt="RC aircraft in flight during a test" />
           </div>
           <div class="project-body">
             <div class="eyebrow">TMAD RC^3 Competition</div>
             <div class="project-date">Jan 2026 - Aug 2026</div>
             <h3>Remote Control Aircraft</h3>
+            <p class="key-result">Led manufacturing of a 1.5 m wingspan, 1.9 kg payload aircraft, from build to flight</p>
             <h4 class="project-subhead">Overview</h4>
             <p>A 1.5 m wingspan, 1.9 kg payload-delivery aircraft built with a multidisciplinary team for the TMAD RC^3 competition, taken from concept to flight.</p>
             <h4 class="project-subhead">What I did</h4>
@@ -161,6 +187,7 @@
             <div class="eyebrow">TMU CanSat Competition - 2nd Place</div>
             <div class="project-date">Feb 2026 - May 2026</div>
             <h3>CanSat: Can-Sized Satellite</h3>
+            <p class="key-result">2nd place at the TMU CanSat competition</p>
             <h4 class="project-subhead">Overview</h4>
             <p>A 500 g can-sized satellite that placed 2nd at the TMU CanSat competition. I was the team’s mechanical and electrical lead.</p>
             <h4 class="project-subhead">What I did</h4>
@@ -185,6 +212,7 @@
             <div class="eyebrow">MARS Competition Team</div>
             <div class="project-date">Sep 2025 - Dec 2025</div>
             <h3>Icarus: Competition Model Rocket</h3>
+            <p class="key-result">My first rocket: 200 m apogee on a Cesaroni G80 motor</p>
             <h4 class="project-subhead">Overview</h4>
             <p>My first rocket, built with my MARS competition team. Icarus flew to an apogee of 200 m (656 ft) on a Cesaroni G80 motor.</p>
             <h4 class="project-subhead">What I did</h4>

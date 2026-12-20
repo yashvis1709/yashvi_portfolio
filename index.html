@@ -12,17 +12,21 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Yashvi Shah | Aerospace Engineering Portfolio" />
   <meta property="og:description" content="Rocketry, robotics, and CAD-driven engineering projects from a second-year Aerospace Engineering student in Toronto, Canada." />
-  <meta property="og:image" content="https://yashvishah.com/images/profile.jpg" />
+  <meta property="og:image" content="https://yashvishah.com/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://yashvishah.com/" />
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Yashvi Shah | Aerospace Engineering Portfolio" />
   <meta name="twitter:description" content="Rocketry, robotics, and CAD-driven engineering projects from a second-year Aerospace Engineering student in Toronto, Canada." />
-  <meta name="twitter:image" content="https://yashvishah.com/images/profile.jpg" />
+  <meta name="twitter:image" content="https://yashvishah.com/images/og-image.jpg" />
 
   <meta name="theme-color" content="#050816" />
-  <link rel="icon" href="favicon.ico" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
 
   <!-- Structured data for search engines -->
@@ -153,7 +157,11 @@
           <a href="projects.html#reaction-wheel" class="project-card-link">
             <article class="project-card" id="reaction-wheel">
               <div class="project-img-grid single">
-                <img src="images/rw_demo.gif" alt="Reaction wheel simulator performing a 90 degree slew with live angle and wheel-speed plots" loading="lazy">
+                <video autoplay muted loop playsinline poster="images/rw_poster.jpg" aria-label="Reaction wheel simulator performing a 90 degree slew with live angle and wheel-speed plots">
+              <source src="images/rw_demo.webm" type="video/webm" />
+              <source src="images/rw_demo.mp4" type="video/mp4" />
+              <img src="images/rw_demo.gif" alt="Reaction wheel simulator performing a 90 degree slew with live angle and wheel-speed plots" />
+            </video>
               </div>
               <div class="project-body">
                 <div class="eyebrow">Personal Project - Ongoing</div>
