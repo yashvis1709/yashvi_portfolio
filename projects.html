@@ -51,6 +51,7 @@
     <section class="section">
       <div class="container project-grid">
         <article class="project-card" id="reaction-wheel">
+          <a class="card-media-link" href="project-reaction-wheel.html" tabindex="-1" aria-hidden="true">
           <div class="project-img-grid single">
             <video autoplay muted loop playsinline poster="images/rw_poster.jpg" aria-label="Animation of the reaction wheel simulator performing a 90 degree slew and recovering from a nudge, with live angle and wheel-speed plots">
               <source src="images/rw_demo.webm" type="video/webm" />
@@ -58,33 +59,16 @@
               <img src="images/rw_demo.gif" alt="Animation of the reaction wheel simulator performing a 90 degree slew and recovering from a nudge, with live angle and wheel-speed plots" />
             </video>
           </div>
+          </a>
           <div class="project-body">
             <div class="eyebrow">Personal Project - Ongoing (v1 of 4)</div>
             <div class="project-date">December 2026</div>
-            <h3>Reaction Wheel Attitude Control System</h3>
+            <h3><a href="project-reaction-wheel.html">Reaction Wheel Attitude Control System</a></h3>
             <p class="key-result">Passed 100/100 Monte Carlo runs, with a 90° slew in 3.5 s and 4.9% overshoot</p>
-            <h4 class="project-subhead">Overview</h4>
-            <p>Satellites can’t push against anything to turn, so most point themselves with reaction wheels: spin a flywheel one way and the spacecraft rotates the other way. v1 is a single-axis attitude control simulator in Python, where a PID controller drives a reaction wheel to point a free-spinning platform, verified against realistic sensor noise and model error.</p>
-            <h4 class="project-subhead">What I did</h4>
-            <ul class="project-list">
-              <li>Derived the equations of motion and built an RK4 simulator, verifying the physics by showing total angular momentum is conserved to within 0.01% over 60 s</li>
-              <li>Designed a 200 Hz PID controller with torque and wheel-speed limits, anti-windup, and SAFE / DAMP / HOLD / SLEW modes, written with no physics inside so it can be ported to firmware</li>
-              <li>Modelled IMU noise, yaw drift, gyro bias, 10 ms sensor delay, 14-bit encoder resolution, and swivel friction</li>
-              <li>Ran a 100-run Monte Carlo study with ±20% inertia error and random gyro bias</li>
-              <li>Built an interactive Streamlit demo and wrote requirements with automated verification tests in pytest</li>
-            </ul>
-            <h4 class="project-subhead">Results</h4>
-            <ul class="project-list">
-              <li>Recovers within ±2° after a nudge in 0.85 s (requirement: under 5 s)</li>
-              <li>90° slew in 3.5 s with 4.9% overshoot and a 140 rpm peak wheel speed (requirements: under 5 s, under 10%, under 1200 rpm)</li>
-              <li>Passed all 100 Monte Carlo runs (worst case 3.66 s, 6.4% overshoot)</li>
-            </ul>
-            <h4 class="project-subhead">Problem I faced</h4>
-            <p>Adding an integral term to remove a small steady pointing error pushed overshoot to 27%. During slews the platform naturally lags the moving target, and the integrator was accumulating that lag. Integrating only while holding fixed it and cut the steady error from 0.35° to 0.08°.</p>
-            <h4 class="project-subhead">What’s next</h4>
-            <p>A steady disturbance slowly fills the wheel with momentum until it hits its speed limit (about 11 s for a 2 mN·m push). Real spacecraft dump momentum with magnetorquers, which is planned for v4. v2 will add a custom KiCad PCB (ESP32-S3, motor driver, IMU) with the controller in C, v3 adds flywheel FEA, LQR, and a Kalman filter, and v4 scales to 3-axis control in a 1U CubeSat form factor.</p>
+            <p class="card-summary">A single-axis spacecraft attitude control simulator in Python. A PID controller drives a reaction wheel to point a free-spinning platform, tested against realistic sensor noise and model error.</p>
             <div class="project-tags"><span class="tag">Python</span><span class="tag">Controls</span><span class="tag">GNC</span><span class="tag">Simulation</span><span class="tag">NumPy</span><span class="tag">Streamlit</span><span class="tag">pytest</span></div>
             <div class="project-links">
+              <a class="project-link" href="project-reaction-wheel.html">Read the full project →</a>
               <a class="project-link" href="https://reaction-wheel-adcs.streamlit.app/" target="_blank" rel="noopener">Try the Live Demo →</a>
               <a class="project-link" href="https://github.com/yashvis1709/reaction-wheel-adcs" target="_blank" rel="noopener">View on GitHub →</a>
             </div>
@@ -92,86 +76,64 @@
         </article>
 
         <article class="project-card" id="cosbeat">
+          <a class="card-media-link" href="project-cosbeat.html" tabindex="-1" aria-hidden="true">
           <div class="project-img-grid">
             <img src="images/cosbeat_app.jpg" alt="CosBEAT assistant answering a question about radiation, with sources cited" />
             <img src="images/cosbeat_team.jpg" alt="Yashvi and her team at NASA Space Apps Toronto" />
           </div>
+          </a>
           <div class="project-body">
             <div class="eyebrow">NASA Space Apps Hackathon</div>
             <div class="project-date">October 2026</div>
-            <h3>CosBEAT: AI Health Monitoring for Space</h3>
+            <h3><a href="project-cosbeat.html">CosBEAT: AI Health Monitoring for Space</a></h3>
             <p class="key-result">Voice AI health assistant grounded in 23 NASA and women’s-health research findings</p>
-            <h4 class="project-subhead">Overview</h4>
-            <p>A voice AI health assistant for astronauts, with a focus on female astronauts. Crew members log nutrition, sleep, exercise, and menstrual cycles by voice, and the assistant asks clarifying questions and updates live health dashboards.</p>
-            <h4 class="project-subhead">What I did</h4>
-            <ul class="project-list">
-              <li>Built the AI chatbot back end, linking a local LLM and Google Gemini to NASA datasets as their only source of information</li>
-              <li>Paired the LLMs with a rules-based safety engine so answers are grounded in 23 NASA and women’s-health research findings</li>
-            </ul>
-            <h4 class="project-subhead">Key challenge</h4>
-            <p>Health advice can’t be guessed. Rather than letting the models answer freely, I limited them to NASA data and put a rules-based safety engine alongside them, so every answer traces back to a cited research finding.</p>
+            <p class="card-summary">A voice AI health assistant for astronauts, built at the NASA Space Apps Challenge. I built the back end, grounding the AI’s answers in NASA research.</p>
             <div class="project-tags"><span class="tag">Python</span><span class="tag">LLMs</span><span class="tag">Google Gemini</span><span class="tag">Back-End Development</span><span class="tag">AI Safety</span></div>
             <div class="project-links">
+              <a class="project-link" href="project-cosbeat.html">Read the full project →</a>
               <a class="project-link" href="https://cosbeat.web.app/" target="_blank" rel="noopener">Visit the CosBEAT Website →</a>
             </div>
           </div>
         </article>
 
         <article class="project-card" id="stardust">
+          <a class="card-media-link" href="project-stardust.html" tabindex="-1" aria-hidden="true">
           <div class="project-img-grid three-up">
             <img src="images/stardustpose.jpg" alt="Yashvi holding the Stardust high-power rocket" />
             <img src="images/stardust_painted.jpg" alt="Stardust rocket freshly painted in gold, pink and black" />
             <img src="images/stardust_pad.jpg" alt="Stardust rocket on the launch rail" />
           </div>
+          </a>
           <div class="project-body">
             <div class="eyebrow">MARS - Lead</div>
             <div class="project-date">August 2026</div>
-            <h3>Stardust: High Power Rocket</h3>
+            <h3><a href="project-stardust.html">Stardust: High Power Rocket</a></h3>
             <p class="key-result">Earned my L1 high-power rocketry certification: about 400 m apogee at 97.4 m/s</p>
-            <h4 class="project-subhead">Overview</h4>
-            <p>A high-power rocket I designed and built from scratch to earn my Level 1 High-Power Rocketry (L1 HPR) certification. Powered by a Cesaroni 164H90-12A solid motor, it reached an apogee of about 400 m and a maximum velocity of 97.4 m/s, and was recovered intact.</p>
-            <h4 class="project-subhead">What I did</h4>
-            <ul class="project-list">
-              <li>Designed the full rocket in OpenRocket, running stability analysis and flight-performance simulations</li>
-              <li>Modelled every component in Onshape with tolerances so each part fit at assembly</li>
-              <li>Manufactured the airframe and integrated the propulsion and recovery systems</li>
-              <li>Launched and recovered the rocket, earning my L1 certification</li>
-            </ul>
-            <h4 class="project-subhead">Problem I faced</h4>
-            <p>Hours before launch, my final inspection caught a fin joint missing epoxy. A loose fin could have made the rocket unstable and broken on landing, so I epoxied the joint and let it set in time, and the flight went well. Now I inspect critical joints well before launch day instead of relying on a last-minute catch.</p>
-            <figure class="project-figure">
-              <img src="images/stardust_openrocket.jpg" alt="OpenRocket model of Stardust: 85.2 cm long, 1.84 cal stability, 386 m simulated apogee" loading="lazy" />
-              <figcaption>OpenRocket model: 85.2 cm long, 1,339 g with motor, 1.84 calibers of stability, 386 m simulated apogee at Mach 0.29.</figcaption>
-            </figure>
+            <p class="card-summary">A high-power rocket I designed and built from scratch to earn my Level 1 certification. It flew on a Cesaroni H motor and was recovered intact.</p>
             <div class="project-tags"><span class="tag">High Power Rocketry</span><span class="tag">OpenRocket</span><span class="tag">Onshape</span><span class="tag">Recovery Systems</span><span class="tag">Aerodynamics</span><span class="tag">Structural Design</span></div>
             <div class="project-links">
+              <a class="project-link" href="project-stardust.html">Read the full project →</a>
               <a class="project-link" href="https://drive.google.com/file/d/1pGl3lynq3PfBPunPWgKXuNSpiLIpBOHi/view?usp=sharing" target="_blank" rel="noopener">Watch Launch Video →</a>
             </div>
           </div>
         </article>
 
         <article class="project-card" id="hailstorm">
+          <a class="card-media-link" href="project-rc-aircraft.html" tabindex="-1" aria-hidden="true">
           <div class="project-img-grid">
             <img src="images/TMAD.jpg" alt="Yashvi holding the team’s blue RC aircraft in a field" />
             <img src="images/TMADflight.jpg" alt="RC aircraft in flight during a test" />
           </div>
+          </a>
           <div class="project-body">
             <div class="eyebrow">TMAD RC^3 Competition</div>
             <div class="project-date">Jan 2026 - Aug 2026</div>
-            <h3>Remote Control Aircraft</h3>
+            <h3><a href="project-rc-aircraft.html">Remote Control Aircraft</a></h3>
             <p class="key-result">Led manufacturing of a 1.5 m wingspan, 1.9 kg payload aircraft, from build to flight</p>
-            <h4 class="project-subhead">Overview</h4>
-            <p>A 1.5 m wingspan, 1.9 kg payload-delivery aircraft built with a multidisciplinary team for the TMAD RC^3 competition, taken from concept to flight.</p>
-            <h4 class="project-subhead">What I did</h4>
-            <ul class="project-list">
-              <li>Co-designed the aircraft and led manufacturing, measuring, epoxying, and fitting the balsa and plywood airframe</li>
-              <li>Wired and soldered the propulsion and control electronics: 3S LiPo, 40 A ESC, servos, and receiver</li>
-              <li>Flight tested the aircraft and troubleshot issues throughout the build</li>
-            </ul>
-            <h4 class="project-subhead">Problem I faced</h4>
-            <p>Load testing showed our landing gear was too weak for real landings. I replaced the toy car wheels we had bought with tougher, less brittle PETG 3D-printed wheels, and added supports under the fuselage so the gear wouldn’t break off. It taught me that load calculations and proper testing have to come before real loads.</p>
+            <p class="card-summary">A payload-delivery RC aircraft built with a multidisciplinary team. I co-designed it, led manufacturing, and wired the flight electronics.</p>
             <div class="project-tags"><span class="tag">Electrical Wiring</span><span class="tag">Soldering</span><span class="tag">CAD</span><span class="tag">3D Printing</span><span class="tag">Flight Testing</span><span class="tag">Airframe Design</span></div>
             <div class="project-links">
+              <a class="project-link" href="project-rc-aircraft.html">Read the full project →</a>
               <a class="project-link" href="https://docs.google.com/presentation/d/19dlYsciCEPtYsi7GzKPdOb9Dhd_R3W7Z/edit?usp=sharing&amp;ouid=105224889068681958290&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">View the Critical Design Review →</a>
               <a class="project-link" href="https://drive.google.com/file/d/17Y-Z8Djo_56-06uK97xco_RTai6ZiFHf/view?usp=sharing" target="_blank" rel="noopener">Watch Flight Video →</a>
             </div>
@@ -179,59 +141,42 @@
         </article>
 
         <article class="project-card" id="cansat">
+          <a class="card-media-link" href="project-cansat.html" tabindex="-1" aria-hidden="true">
           <div class="project-img-grid cad">
             <img src="images/cansat_section.jpg" alt="Section view of the CanSat CAD model in Onshape" />
             <img src="images/cansat_exploded.jpg" alt="CanSat three-pillar shelf structure in Onshape" />
           </div>
+          </a>
           <div class="project-body">
             <div class="eyebrow">TMU CanSat Competition - 2nd Place</div>
             <div class="project-date">Feb 2026 - May 2026</div>
-            <h3>CanSat: Can-Sized Satellite</h3>
+            <h3><a href="project-cansat.html">CanSat: Can-Sized Satellite</a></h3>
             <p class="key-result">2nd place at the TMU CanSat competition</p>
-            <h4 class="project-subhead">Overview</h4>
-            <p>A 500 g can-sized satellite that placed 2nd at the TMU CanSat competition. I was the team’s mechanical and electrical lead.</p>
-            <h4 class="project-subhead">What I did</h4>
-            <ul class="project-list">
-              <li>Designed and modelled the CanSat in Onshape: a three-pillar shelf structure, a servo release mechanism, and mounts placing the GPS, IMU, barometer, and radio for clean sensor data</li>
-              <li>Created the wiring diagrams and electrical layout for the Arduino flight computer, sensors, NRF24L01 telemetry radio, and 7.4 V power system</li>
-              <li>Calculated the power budget</li>
-              <li>Sized a 1.19 m² cruciform ripstop-nylon parachute from a drag balance to meet a 3 ± 1 m/s descent-rate requirement</li>
-            </ul>
-            <h4 class="project-subhead">What I learned</h4>
-            <p>The CanSat had to meet mass, power, and descent-rate requirements at once, so I learned to design backward from the requirements and treat every part as part of a system. Where a sensor sits can matter as much as the sensor itself.</p>
+            <p class="card-summary">A 500 g can-sized satellite with a servo release mechanism, telemetry radio, and custom parachute. I was the mechanical and electrical lead.</p>
             <div class="project-tags"><span class="tag">Onshape</span><span class="tag">Arduino</span><span class="tag">Wiring Diagrams</span><span class="tag">Power Budget</span><span class="tag">Parachute Sizing</span></div>
+            <div class="project-links">
+              <a class="project-link" href="project-cansat.html">Read the full project →</a>
+            </div>
           </div>
         </article>
 
         <article class="project-card" id="model-rocket">
+          <a class="card-media-link" href="project-icarus.html" tabindex="-1" aria-hidden="true">
           <div class="project-img-grid">
             <img src="images/icarus_team.jpg" alt="Yashvi and her MARS team holding the Icarus model rocket" />
             <img src="images/icarus_cad.jpg" alt="Icarus rocket CAD model in Onshape" />
           </div>
+          </a>
           <div class="project-body">
             <div class="eyebrow">MARS Competition Team</div>
             <div class="project-date">Sep 2025 - Dec 2025</div>
-            <h3>Icarus: Competition Model Rocket</h3>
+            <h3><a href="project-icarus.html">Icarus: Competition Model Rocket</a></h3>
             <p class="key-result">My first rocket: 200 m apogee on a Cesaroni G80 motor</p>
-            <h4 class="project-subhead">Overview</h4>
-            <p>My first rocket, built with my MARS competition team. Icarus flew to an apogee of 200 m (656 ft) on a Cesaroni G80 motor.</p>
-            <h4 class="project-subhead">What I did</h4>
-            <ul class="project-list">
-              <li>Designed the rocket in Onshape</li>
-              <li>Simulated its flight in OpenRocket</li>
-              <li>Built and flew it with my team</li>
-            </ul>
-            <h4 class="project-subhead">What I learned</h4>
-            <p>Icarus introduced me to the full design, simulate, build, and fly cycle that I later used to scratch-build my Level 1 high-power rocket.</p>
-            <figure class="project-figure photo">
-              <img src="images/icarus_painted.jpg" alt="Icarus model rocket painted white with gold feather bands" loading="lazy" />
-              <figcaption>The finished Icarus, painted and ready for launch.</figcaption>
-            </figure>
-            <figure class="project-figure">
-              <img src="images/icarus_sim.jpg" alt="OpenRocket control simulation of total acceleration over the Icarus flight" loading="lazy" />
-              <figcaption>OpenRocket simulation of total acceleration from ignition to landing, marking motor burnout, apogee, and recovery deployment.</figcaption>
-            </figure>
+            <p class="card-summary">My first rocket, designed in Onshape and simulated in OpenRocket with my MARS competition team.</p>
             <div class="project-tags"><span class="tag">Onshape</span><span class="tag">OpenRocket</span><span class="tag">Flight Simulation</span><span class="tag">Model Rocketry</span></div>
+            <div class="project-links">
+              <a class="project-link" href="project-icarus.html">Read the full project →</a>
+            </div>
           </div>
         </article>
        </div>
