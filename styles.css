@@ -553,3 +553,10 @@ html, body { overflow-x: clip; }
 @media (max-width: 560px) { .card-cta { align-self: stretch; } .back-btn { width: auto !important; } }
 .brand-mark { background: none; box-shadow: none; width: 40px; height: 40px; filter: drop-shadow(0 0 10px rgba(79,209,255,.35)); }
 .brand-mark svg { display: block; overflow: visible; }
+
+/* ===== Skills ===== */
+.skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.skill-group h3 { font-size: 17px; margin: 0; }
+.skill-group .project-tags { padding-top: 14px; margin-top: 0; }
+.skill-group .tag { font-size: 13px; }
+@media (max-width: 880px) { .skills-grid { grid-template-columns: 1fr; } }
